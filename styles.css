@@ -753,6 +753,11 @@ ul {
   position: relative;
 }
 
+.bento-header .section-sub {
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .bento-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -1128,6 +1133,11 @@ ul {
   margin-bottom: 48px;
   padding: 0 32px;
   position: relative;
+}
+
+.devices-header .section-sub {
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .devices-scroll-wrap {
