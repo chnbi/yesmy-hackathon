@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yes | Uncap Yourself — Malaysia's Most Advanced 5G Network</title>
+  <meta name="description"
+    content="Malaysia's fastest 5G network. No limits. No cap. Plans from RM38/mth. Stream, game, and create without limits on Yes 5G Advanced.">
+  <meta name="theme-color" content="#FF0084">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ===== PROMO TICKER ===================================== -->
+  <div id="promo-ticker" class="visible">
+    <div class="ticker-inner">
+      <div class="ticker-item">🎉 Gembira Raya — Save RM1,000+ on iPhone 17 <a href="https://www.yes.my/gembiraya/"
+          target="_blank">Shop Now →</a></div>
+      <div class="ticker-dot"></div>
+      <div class="ticker-item">⚡ Malaysia's First 5G Advanced — Lowest Price Guaranteed</div>
+      <div class="ticker-dot"></div>
+      <div class="ticker-item">📱 Samsung Galaxy S26 — <a href="https://www.yes.my/samsung-galaxy/"
+          target="_blank">Pre-order Now →</a></div>
+      <div class="ticker-dot"></div>
+      <!-- Duplicate for seamless loop -->
+      <div class="ticker-item">🎉 Gembira Raya — Save RM1,000+ on iPhone 17 <a href="https://www.yes.my/gembiraya/"
+          target="_blank">Shop Now →</a></div>
+      <div class="ticker-dot"></div>
+      <div class="ticker-item">⚡ Malaysia's First 5G Advanced — Lowest Price Guaranteed</div>
+      <div class="ticker-dot"></div>
+      <div class="ticker-item">📱 Samsung Galaxy S26 — <a href="https://www.yes.my/samsung-galaxy/"
+          target="_blank">Pre-order Now →</a></div>
+    </div>
+  </div>
+
+  <!-- ===== NAVBAR =========================================== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="https://www.yes.my/" class="nav-logo">
+        <div class="nav-logo-badge">yes</div>
+        <span class="nav-logo-text">Yes</span>
+      </a>
+
+      <ul class="nav-links">
+        <li class="nav-dropdown">
+          <a href="https://www.yes.my/yes-postpaid-plans/" class="has-dropdown">Postpaid</a>
+          <div class="dropdown-menu">
+            <a href="https://www.yes.my/yes-postpaid-plans/">Plan Only</a>
+            <a href="https://www.yes.my/yes-postpaid-infinite-5g/">Plan + Device</a>
+            <a href="https://www.yes.my/roaming/">YesRoam</a>
+          </div>
+        </li>
+        <li><a href="https://www.yes.my/yes-prepaid-plans/">Prepaid</a></li>
+        <li class="nav-dropdown">
+          <a href="https://www.yes.my/devices/" class="has-dropdown">Devices</a>
+          <div class="dropdown-menu">
+            <a href="https://www.yes.my/devices/">All Devices</a>
+            <a href="https://www.yes.my/iphone/">iPhone</a>
+            <a href="https://www.yes.my/samsung-galaxy/">Samsung Galaxy</a>
+          </div>
+        </li>
+        <li class="nav-dropdown">
+          <a href="https://www.yes.my/yes-5g-broadband/" class="has-dropdown">Broadband</a>
+          <div class="dropdown-menu">
+            <a href="https://www.yes.my/yes-5g-broadband/">Home Gateway</a>
+            <a href="https://www.yes.my/yes-5g-broadband/">Flexi Broadband</a>
+            <a href="https://www.yes.my/yes-5g-mobile-wifi/">Mobile WiFi</a>
+          </div>
+        </li>
+        <li><a href="https://www.cloudgaming.my/">Gaming</a></li>
+        <li class="nav-dropdown">
+          <a href="https://www.yes.my/docs/faq" class="has-dropdown">Support</a>
+          <div class="dropdown-menu">
+            <a href="https://www.yes.my/docs/faq">FAQ</a>
+            <a href="https://www.yes.my/support/offlinechat/">Ask Sofia (AI)</a>
+            <a href="https://www.yes.my/coverage/">Coverage Map</a>
+            <a href="https://www.yes.my/speed-test/">Speed Test</a>
+          </div>
+        </li>
+      </ul>
+
+      <div class="nav-right">
+        <div class="lang-toggle">
+          <span onclick="window.location='https://www.yes.my/'">EN</span>
+          <span style="opacity:0.3">|</span>
+          <span onclick="window.location='https://www.yes.my/ms/'">BM</span>
+          <span style="opacity:0.3">|</span>
+          <span onclick="window.location='https://www.yes.my/zh-hans/'">中文</span>
+        </div>
+        <a href="https://play.google.com/store/apps/details?id=my.yes.yes4g" target="_blank" class="btn-nav">Get App</a>
+        <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobile-nav">
+    <button class="mobile-nav-close" id="mobile-nav-close">✕</button>
+    <nav class="mobile-nav-links">
+      <a href="https://www.yes.my/yes-postpaid-plans/">Postpaid Plans</a>
+      <a href="https://www.yes.my/yes-prepaid-plans/">Prepaid Plans</a>
+      <a href="https://www.yes.my/devices/">Devices</a>
+      <a href="https://www.yes.my/yes-5g-broadband/">Broadband</a>
+      <a href="https://www.cloudgaming.my/">Gaming</a>
+      <a href="https://www.yes.my/coverage/">Coverage</a>
+      <a href="https://www.yes.my/docs/faq">Support</a>
+    </nav>
+    <div class="mobile-nav-cta">
+      <a href="https://www.yes.my/yes-postpaid-plans/" class="btn-mobile-cta">Explore Plans</a>
+      <a href="https://play.google.com/store/apps/details?id=my.yes.yes4g" target="_blank"
+        class="btn-mobile-outline">Download MyYes App</a>
+    </div>
+  </div>
+
+  <!-- ===== HERO ============================================= -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-gradient"></div>
+    <div class="hero-grain"></div>
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Glow blobs -->
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span></span>
+        Malaysia's First 5G Advanced
+      </div>
+
+      <h1 class="hero-headline">
+        Your wifi is<br>
+        holding you back.<br>
+        <em>Yes isn't.</em>
+      </h1>
+
+      <p class="hero-sub">
+        The whole family online. At the same time. Still fast.<br>
+        Plans from RM38/mth. No cap. No throttle. Ever.
+      </p>
+
+      <div class="hero-ctas">
+        <a href="https://www.yes.my/yes-postpaid-plans/" class="btn-primary">
+          Explore Plans <span class="arrow">→</span>
+        </a>
+        <a href="https://www.yes.my/coverage/" class="btn-outline">
+          Check Coverage
+        </a>
+        <a href="https://www.yes.my/gembiraya/" class="btn-raya">
+          🎉 Raya Deals — Save RM1,000+
+        </a>
+      </div>
+
+      <!-- Lifestyle pills -->
+      <div class="hero-pills">
+        <div class="hero-pill">
+          <img src="images/lifestyle_creator.png" alt="Content creator" class="hero-pill-avatar">
+          <span class="pill-text">Go live. Don't think about the bars.</span>
+        </div>
+        <div class="hero-pill">
+          <img src="images/lifestyle_family.png" alt="Malaysian family" class="hero-pill-avatar">
+          <span class="pill-text">4 devices. Zero arguments about the wifi.</span>
+        </div>
+        <div class="hero-pill">
+          <img src="images/lifestyle_worker.png" alt="Remote worker" class="hero-pill-avatar">
+          <span class="pill-text">Your best work happens at the kopitiam.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-chevron"></div>
+    </div>
+  </section>
+
+  <!-- ===== WHY YES — BENTO GRID ============================= -->
+  <section id="why-yes">
+    <div class="bento-header reveal">
+      <p class="section-label">Why Yes?</p>
+      <h2 class="section-title">The Proof Behind the Promise</h2>
+      <p class="section-sub">Not just fast. Not just cheap. Yes delivers what others won't dare promise.</p>
+    </div>
+
+    <div class="bento-grid container">
+      <!-- Featured wide card -->
+      <div class="bento-card featured reveal">
+        <div class="bento-card-glow"></div>
+        <div>
+          <span class="bento-icon">🚫</span>
+          <div class="bento-value">No Cap</div>
+          <div class="bento-label">Data & Speed — Forever</div>
+          <div class="bento-desc">The only network in Malaysia with zero data cap, zero speed cap. What you pay is what
+            you get — every single day.</div>
+        </div>
+        <div class="bento-badge">Industry First</div>
+      </div>
+
+      <!-- Tall card -->
+      <div class="bento-card featured-tall reveal reveal-delay-1">
+        <div class="bento-card-glow"></div>
+        <span class="bento-icon">⚡</span>
+        <div class="bento-value">5G</div>
+        <div class="bento-label">Advanced Network</div>
+        <div class="bento-desc">Malaysia's first 5G Advanced — deeper indoor coverage, wider outdoor reach, powered by
+          700MHz + 3500MHz.</div>
+        <div class="bento-badge">Malaysia First</div>
+      </div>
+
+      <!-- Price -->
+      <div class="bento-card reveal reveal-delay-2">
+        <span class="bento-icon">☕</span>
+        <div class="bento-value">RM38</div>
+        <div class="bento-label">Coffee Money. 5G Speed.</div>
+        <div class="bento-desc">Cheaper than your daily latte habit. Seriously.</div>
+        <div class="bento-badge">Lowest Price Guaranteed</div>
+      </div>
+
+      <!-- Speed -->
+      <div class="bento-card reveal reveal-delay-3">
+        <span class="bento-icon">🚀</span>
+        <div class="bento-value">1000+</div>
+        <div class="bento-label">Mbps Speed</div>
+        <div class="bento-desc">Stream 4K, game, video call — all at once. No one waits.</div>
+      </div>
+
+      <!-- Calls -->
+      <div class="bento-card reveal reveal-delay-4">
+        <span class="bento-icon">📞</span>
+        <div class="bento-value">HD</div>
+        <div class="bento-label">Crystal Clear</div>
+        <div class="bento-desc">Call Mom without the "Can you hear me?" part.</div>
+      </div>
+
+      <!-- Coverage -->
+      <div class="bento-card reveal reveal-delay-5">
+        <span class="bento-icon">🌐</span>
+        <div class="bento-value">All MY</div>
+        <div class="bento-label">From Sunway to Sandakan</div>
+        <div class="bento-desc">Nationwide 5G Advanced roll-out. Growing every month.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PLANS ============================================ -->
+  <section id="plans">
+    <div class="plans-header reveal">
+      <p class="section-label">Plans & Pricing</p>
+      <h2 class="section-title">Pick Your Speed</h2>
+      <p class="section-sub" style="margin:16px auto 0;text-align:center;">No hidden fees. No nasty surprises. Just
+        internet.</p>
+    </div>
+
+    <!-- Toggle -->
+    <div class="plan-toggle">
+      <button class="plan-toggle-btn active" id="toggle-postpaid" onclick="switchPlan('postpaid')">Postpaid</button>
+      <button class="plan-toggle-btn" id="toggle-prepaid" onclick="switchPlan('prepaid')">Prepaid</button>
+    </div>
+
+    <!-- Postpaid Plans -->
+    <div class="plans-section" data-active="postpaid" id="plans-section">
+      <div class="plans-grid postpaid-plans">
+        <!-- P38 -->
+        <div class="plan-card reveal">
+          <div class="plan-name">Infinite 5G</div>
+          <div class="plan-type">For the essentials — done right</div>
+          <div class="plan-price-row">
+            <span class="plan-currency">RM</span>
+            <span class="plan-price">38</span>
+          </div>
+          <div class="plan-per">/month</div>
+          <div class="plan-data">Unlimited</div>
+          <div class="plan-data-label">5G Data — No Cap</div>
+          <ul class="plan-features">
+            <li class="plan-feature"><span class="check">✓</span> Unlimited 5G Data</li>
+            <li class="plan-feature"><span class="check">✓</span> No Data Cap, No FUP</li>
+            <li class="plan-feature"><span class="check">✓</span> Unlimited Calls</li>
+            <li class="plan-feature"><span class="check">✓</span> 5G Advanced Network</li>
+          </ul>
+          <a href="https://www.yes.my/yes-postpaid-plans/" class="btn-plan">Choose Plan</a>
+        </div>
+
+        <!-- P68 Popular -->
+        <div class="plan-card popular reveal reveal-delay-1">
+          <div class="plan-popular-badge">⭐ Most Popular</div>
+          <div class="plan-name">Infinite 5G Plus</div>
+          <div class="plan-type">Speed meets sweet spot</div>
+          <div class="plan-price-row">
+            <span class="plan-currency">RM</span>
+            <span class="plan-price">68</span>
+          </div>
+          <div class="plan-per">/month</div>
+          <div class="plan-data">Unlimited</div>
+          <div class="plan-data-label">Full Speed — 1000+ Mbps</div>
+          <ul class="plan-features">
+            <li class="plan-feature"><span class="check">✓</span> Unlimited 5G Advanced</li>
+            <li class="plan-feature"><span class="check">✓</span> No Speed Cap — 1000+ Mbps</li>
+            <li class="plan-feature"><span class="check">✓</span> Unlimited Calls + IDD</li>
+            <li class="plan-feature"><span class="check">✓</span> Hotspot Sharing</li>
+          </ul>
+          <a href="https://www.yes.my/yes-postpaid-plans/" class="btn-plan">Choose Plan</a>
+        </div>
+
+        <!-- P98 -->
+        <div class="plan-card reveal reveal-delay-2">
+          <div class="plan-name">Infinite 5G Max</div>
+          <div class="plan-type">For the addicts. You know who you are. 🚀</div>
+          <div class="plan-price-row">
+            <span class="plan-currency">RM</span>
+            <span class="plan-price">98</span>
+          </div>
+          <div class="plan-per">/month</div>
+          <div class="plan-data">Unlimited+</div>
+          <div class="plan-data-label">Priority Speed · YesRoam Ready</div>
+          <ul class="plan-features">
+            <li class="plan-feature"><span class="check">✓</span> Priority 5G Advanced</li>
+            <li class="plan-feature"><span class="check">✓</span> YesRoam International Data</li>
+            <li class="plan-feature"><span class="check">✓</span> Unlimited Calls + IDD 30 Countries</li>
+            <li class="plan-feature"><span class="check">✓</span> Multi-SIM (up to 3)</li>
+          </ul>
+          <a href="https://www.yes.my/yes-postpaid-plans/" class="btn-plan">Choose Plan</a>
+        </div>
+      </div>
+
+      <!-- Prepaid Plans (hidden) -->
+      <div class="plans-grid prepaid-plans" style="display:none;">
+        <div class="plan-card reveal">
+          <div class="plan-name">Prepaid</div>
+          <div class="plan-type">No strings attached</div>
+          <div class="plan-price-row">
+            <span class="plan-currency">RM</span>
+            <span class="plan-price">25</span>
+          </div>
+          <div class="plan-per">/30 days</div>
+          <div class="plan-data">30GB</div>
+          <div class="plan-data-label">5G Data</div>
+          <ul class="plan-features">
+            <li class="plan-feature"><span class="check">✓</span> 30GB 5G Data</li>
+            <li class="plan-feature"><span class="check">✓</span> Unlimited On-Net Calls</li>
+            <li class="plan-feature"><span class="check">✓</span> No Contract</li>
+          </ul>
+          <a href="https://www.yes.my/yes-prepaid-plans/" class="btn-plan">Get Now</a>
+        </div>
+
+        <div class="plan-card popular reveal reveal-delay-1">
+          <div class="plan-popular-badge">⭐ Most Popular</div>
+          <div class="plan-name">Prepaid Plus</div>
+          <div class="plan-type">Unlimited. No contract.</div>
+          <div class="plan-price-row">
+            <span class="plan-currency">RM</span>
+            <span class="plan-price">45</span>
+          </div>
+          <div class="plan-per">/30 days</div>
+          <div class="plan-data">Unlimited</div>
+          <div class="plan-data-label">5G Data — No Cap</div>
+          <ul class="plan-features">
+            <li class="plan-feature"><span class="check">✓</span> Unlimited 5G Data</li>
+            <li class="plan-feature"><span class="check">✓</span> No Data Cap, No FUP</li>
+            <li class="plan-feature"><span class="check">✓</span> Unlimited Calls</li>
+          </ul>
+          <a href="https://www.yes.my/yes-prepaid-plans/" class="btn-plan">Get Now</a>
+        </div>
+
+        <div class="plan-card reveal reveal-delay-2">
+          <div class="plan-name">Prepaid Max</div>
+          <div class="plan-type">Full speed. No commitment.</div>
+          <div class="plan-price-row">
+            <span class="plan-currency">RM</span>
+            <span class="plan-price">65</span>
+          </div>
+          <div class="plan-per">/30 days</div>
+          <div class="plan-data">Unlimited+</div>
+          <div class="plan-data-label">5G Advanced — Max Speed</div>
+          <ul class="plan-features">
+            <li class="plan-feature"><span class="check">✓</span> Unlimited 5G Advanced</li>
+            <li class="plan-feature"><span class="check">✓</span> No Speed Cap — 1000+ Mbps</li>
+            <li class="plan-feature"><span class="check">✓</span> Hotspot Tethering</li>
+          </ul>
+          <a href="https://www.yes.my/yes-prepaid-plans/" class="btn-plan">Get Now</a>
+        </div>
+      </div>
+    </div>
+
+    <p style="text-align:center;margin-top:32px;font-size:13px;color:var(--yes-gray);">
+      T&amp;C apply. <a href="https://www.yes.my/yes-postpaid-plans/"
+        style="color:var(--yes-magenta);font-weight:600;">View all plans →</a>
+    </p>
+  </section>
+
+  <!-- ===== DEVICES ========================================== -->
+  <section id="devices">
+    <div class="devices-header reveal">
+      <p class="section-label">Devices</p>
+      <h2 class="section-title">Best Phones. Best Network.</h2>
+      <p class="section-sub" style="margin:12px auto 0;text-align:center;">Flexible monthly installments on 5G Advanced
+        devices.</p>
+    </div>
+
+    <div class="devices-scroll-wrap">
+      <div class="devices-track">
+        <!-- iPhone 17 Pro -->
+        <div class="device-card">
+          <div class="device-promo-badge">SAVE RM1,000+</div>
+          <div class="device-img-wrap">
+            <div class="device-placeholder">📱</div>
+          </div>
+          <div class="device-info">
+            <div class="device-brand">Apple</div>
+            <div class="device-name">iPhone 17 Pro</div>
+            <div class="device-rrp">RRP RM5,499</div>
+            <div class="device-price">From <strong>RM65</strong>/mth</div>
+            <a href="http://store.yes.my/add-to-cart/269" target="_blank" class="btn-device">Buy Now</a>
+          </div>
+        </div>
+
+        <!-- iPhone Air -->
+        <div class="device-card">
+          <div class="device-promo-badge">SAVE RM1,000+</div>
+          <div class="device-img-wrap">
+            <div class="device-placeholder">📱</div>
+          </div>
+          <div class="device-info">
+            <div class="device-brand">Apple</div>
+            <div class="device-name">iPhone Air</div>
+            <div class="device-rrp">RRP RM4,999</div>
+            <div class="device-price">From <strong>RM52</strong>/mth</div>
+            <a href="http://store.yes.my/add-to-cart/268" target="_blank" class="btn-device">Buy Now</a>
+          </div>
+        </div>
+
+        <!-- Samsung Galaxy S26 -->
+        <div class="device-card">
+          <div class="device-promo-badge">5G Advanced</div>
+          <div class="device-img-wrap">
+            <div class="device-placeholder">📱</div>
+          </div>
+          <div class="device-info">
+            <div class="device-brand">Samsung</div>
+            <div class="device-name">Galaxy S26</div>
+            <div class="device-rrp">Pre-order Now</div>
+            <div class="device-price">Lowest Price <strong>Guaranteed</strong></div>
+            <a href="https://www.yes.my/samsung-galaxy/" target="_blank" class="btn-device">Pre-order</a>
+          </div>
+        </div>
+
+        <!-- iPhone 16e -->
+        <div class="device-card">
+          <div class="device-img-wrap">
+            <div class="device-placeholder">📱</div>
+          </div>
+          <div class="device-info">
+            <div class="device-brand">Apple</div>
+            <div class="device-name">iPhone 16e</div>
+            <div class="device-rrp">RRP RM2,999</div>
+            <div class="device-price">From <strong>RM0</strong>/mth</div>
+            <a href="http://store.yes.my/add-to-cart/196" target="_blank" class="btn-device">Buy Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:32px;padding:0 32px;">
+      <a href="https://www.yes.my/devices/" class="btn-outline"
+        style="display:inline-flex;align-items:center;gap:8px;border-color:var(--yes-magenta);color:var(--yes-magenta);padding:14px 32px;">
+        View All Devices →
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== BROADBAND ======================================== -->
+  <section id="broadband">
+    <div class="broadband-inner">
+      <div class="broadband-left">
+        <p class="section-label">5G Broadband</p>
+        <h2 class="section-title reveal">Power Your Home.<br>Power Your Journey.</h2>
+        <p class="section-sub reveal">5G Advanced speeds for your home, office, or wherever you go. No contracts.</p>
+
+        <div class="speed-display reveal">
+          <div class="speed-ring">
+            <div class="speed-number" id="speed-counter">0</div>
+            <div class="speed-unit">Mbps</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="broadband-right">
+        <div class="broadband-cards">
+          <!-- Gateway -->
+          <a href="https://www.yes.my/yes-5g-broadband/" class="bb-card reveal">
+            <div class="bb-icon">🏠</div>
+            <div class="bb-info">
+              <div class="bb-title">5G Home Gateway</div>
+              <div class="bb-desc">Whole-home WiFi. Plug in and go.</div>
+            </div>
+            <div style="text-align:right;">
+              <div class="bb-price">RM89<small>/mth</small></div>
+            </div>
+          </a>
+
+          <!-- Flexi -->
+          <a href="https://www.yes.my/yes-5g-broadband/" class="bb-card reveal reveal-delay-1">
+            <div class="bb-icon">🔌</div>
+            <div class="bb-info">
+              <div class="bb-title">5G Flexi Broadband</div>
+              <div class="bb-desc">Portable. Move it anywhere.</div>
+            </div>
+            <div style="text-align:right;">
+              <div class="bb-price">RM79<small>/mth</small></div>
+            </div>
+          </a>
+
+          <!-- MiFi -->
+          <a href="https://www.yes.my/yes-5g-mobile-wifi/" class="bb-card reveal reveal-delay-2">
+            <div class="bb-icon">📡</div>
+            <div class="bb-info">
+              <div class="bb-title">5G Mobile WiFi</div>
+              <div class="bb-desc">WiFi on-the-go. Share up to 10 devices.</div>
+            </div>
+            <div style="text-align:right;">
+              <div class="bb-price">RM59<small>/mth</small></div>
+            </div>
+          </a>
+
+          <div style="padding:16px 0;">
+            <a href="https://www.yes.my/yes-5g-broadband/" class="btn-primary" style="display:inline-flex;">
+              Explore Broadband <span class="arrow">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRUST BAR ======================================== -->
+  <section id="trust-bar">
+    <div class="trust-bar-inner">
+      <div class="trust-item">
+        <span class="trust-icon">🏢</span>
+        <div class="trust-info">
+          <span class="trust-small">Backed by</span>
+          <span class="trust-big">YTL Corporation</span>
+        </div>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <span class="trust-icon">📡</span>
+        <div class="trust-info">
+          <span class="trust-small">Licensed by</span>
+          <span class="trust-big">MCMC Malaysia</span>
+        </div>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <span class="trust-icon">🏆</span>
+        <div class="trust-info">
+          <span class="trust-small">Award</span>
+          <span class="trust-big">Best 5G 2025</span>
+        </div>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <span class="trust-icon">⭐</span>
+        <div class="trust-info">
+          <span class="trust-small">MyYes App</span>
+          <span class="trust-big">4.5★ Rating</span>
+        </div>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <span class="trust-icon">🔒</span>
+        <div class="trust-info">
+          <span class="trust-small">Data</span>
+          <span class="trust-big">PDPA Compliant</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER =========================================== -->
+  <footer id="footer">
+    <!-- App download row -->
+    <div class="footer-app-row">
+      <div class="footer-app-text">
+        <strong>Skip the queue.</strong> Do everything on the MyYes App.
+      </div>
+      <div class="footer-app-links">
+        <a href="https://play.google.com/store/apps/details?id=my.yes.yes4g" target="_blank" class="footer-app-btn">▶
+          Google Play</a>
+        <a href="https://apps.apple.com/my/app/myyes/id1047605069" target="_blank" class="footer-app-btn"> App Store</a>
+      </div>
+    </div>
+
+    <div class="footer-top">
+      <!-- Brand -->
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="footer-logo-badge">yes</div>
+          <div class="footer-logo-text">Yes</div>
+        </div>
+        <p class="footer-tagline">Malaysia's most advanced 5G network. No Cap. No Limits.</p>
+        <div class="footer-socials">
+          <a href="https://www.facebook.com/yes.my" target="_blank" class="social-btn" aria-label="Facebook">f</a>
+          <a href="https://www.instagram.com/yes.my" target="_blank" class="social-btn" aria-label="Instagram">✦</a>
+          <a href="https://www.tiktok.com/@yesmalaysia" target="_blank" class="social-btn" aria-label="TikTok">♪</a>
+          <a href="https://www.youtube.com/@YesMalaysia" target="_blank" class="social-btn" aria-label="YouTube">▶</a>
+          <a href="https://twitter.com/yes_my" target="_blank" class="social-btn" aria-label="X">𝕏</a>
+        </div>
+      </div>
+
+      <!-- Plans -->
+      <div>
+        <div class="footer-col-title">Plans & Pricing</div>
+        <div class="footer-links">
+          <a href="https://www.yes.my/yes-prepaid-plans/">Prepaid Plans</a>
+          <a href="https://www.yes.my/yes-postpaid-plans/">Postpaid Plans</a>
+          <a href="https://www.yes.my/shop/broadband/home-broadband/">Home Broadband</a>
+          <a href="https://www.yes.my/roaming/">YesRoam</a>
+        </div>
+      </div>
+
+      <!-- Explore -->
+      <div>
+        <div class="footer-col-title">Explore</div>
+        <div class="footer-links">
+          <a href="https://www.yes.my/devices/">Devices</a>
+          <a href="https://www.yes.my/keep-your-number/">Switch To Yes</a>
+          <a href="https://www.cloudgaming.my/">Cloud Gaming</a>
+          <a href="https://www.yes.my/business">For Business</a>
+        </div>
+      </div>
+
+      <!-- Tools -->
+      <div>
+        <div class="footer-col-title">Tools</div>
+        <div class="footer-links">
+          <a href="https://www.yes.my/coverage/">Coverage Map</a>
+          <a href="https://www.yes.my/speed-test/">Speed Test</a>
+          <a href="https://www.yes.my/trackorder/">Track Order</a>
+          <a href="https://store.yes.my/pay-and-reload">Reload</a>
+        </div>
+      </div>
+
+      <!-- Company -->
+      <div>
+        <div class="footer-col-title">Company & Help</div>
+        <div class="footer-links">
+          <a href="https://ytl.com/" target="_blank">YTL Corporation</a>
+          <a href="https://www.yes.my/docs/faq">FAQ</a>
+          <a href="https://www.yes.my/support/offlinechat/">Ask Sofia (AI)</a>
+          <a href="https://www.yes.my/faq/howtoactivatesim">Activate SIM</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-copyright">
+        © 2026 YTL Communications Sdn. Bhd. (738392-H). All rights reserved.<br>
+        A member of the YTL Group of Companies.
+      </div>
+      <div class="footer-legal">
+        <a href="https://www.yes.my/tnc/general-tnc/">Terms & Conditions</a>
+        <a href="https://ytl.com/privacypolicy.asp" target="_blank">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Agentation Visual Feedback Tool -->
+  <script src="https://unpkg.com/agentation"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
